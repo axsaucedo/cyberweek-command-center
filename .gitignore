@@ -95,3 +95,7 @@ dist/
 node_modules
 node_modules/
 node_modules
+tmp/
+REPORT.md
+test-results/
+playwright-report/
